@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- quick create actions offered to everyone -->
+    <record id="view_axw_quick_create_list" model="ir.ui.view">
+        <field name="name">axw.theme.quick.create.list</field>
+        <field name="model">axw.theme.quick.create</field>
+        <field name="arch" type="xml">
+            <tree editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="model_id" options="{'no_create': True}"/>
+                <field name="icon"/>
+                <field name="user_id" options="{'no_create': True}"/>
+                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+    <record id="view_axw_quick_create_search" model="ir.ui.view">
+        <field name="name">axw.theme.quick.create.search</field>
+        <field name="model">axw.theme.quick.create</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="user_id"/>
+                <filter name="shared" string="Shared with everyone" domain="[('user_id', '=', False)]"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_axw_quick_create" model="ir.actions.act_window">
+        <field name="name">Quick Create Actions</field>
+        <field name="res_model">axw.theme.quick.create</field>
+        <field name="view_mode">tree</field>
+        <field name="context">{'search_default_shared': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Offer a quick create action to everyone</p>
+            <p>Shared actions appear in the Quick create menu of every user. Users can add their own as well.</p>
+        </field>
+    </record>
+
+    <record id="res_config_settings_view_form_axw_theme" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axw.theme</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('settings')]" position="inside">
+                <div class="app_settings_block" data-string="Workspace Theme" string="Workspace Theme" data-key="axs_workspace_theme" groups="base.group_system">
+                    <h2>Theme</h2>
+<div class="row mt16 o_settings_container" name="axw_theme_main">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_theme_editor"><div class="o_setting_right_pane"><span class="o_form_label">Company Theme</span><div class="text-muted">Menu layout, colours, icons, buttons, fonts and workspace tools every user starts with</div><div class="content-group"><div class="mt-2"><button name="action_axw_open_customizer" type="object" string="Open the theme editor" icon="fa-paint-brush" class="btn-link"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_theme_allow_user"><div class="o_setting_left_pane"><field name="axw_theme_allow_user"/></div><div class="o_setting_right_pane"><label for="axw_theme_allow_user"/><div class="text-muted">Users may choose their own layout, colours and styles. Dark mode, zoom, app order and split view are always personal</div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_quick_create"><div class="o_setting_right_pane"><span class="o_form_label">Quick Create Actions</span><div class="text-muted">Documents everyone can create from the workspace bar</div><div class="content-group"><div class="mt-2"><button name="%(axs_workspace_theme.action_axw_quick_create)d" type="action" string="Manage quick create actions" icon="fa-plus" class="btn-link"/></div></div></div></div>
+                    </div>
+                    <h2>Images and Fonts</h2>
+<div class="row mt16 o_settings_container" name="axw_theme_images">
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_drawer_image"><div class="o_setting_right_pane"><span class="o_form_label">App Menu Image</span><div class="text-muted">Background image users can choose for the app menu</div><div class="content-group"><div class="mt-2"><field name="axw_drawer_image" widget="image" class="o_axw_settings_image"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_sidebar_image"><div class="o_setting_right_pane"><span class="o_form_label">Sidebar Image</span><div class="text-muted">Background image users can choose for the sidebar</div><div class="content-group"><div class="mt-2"><field name="axw_sidebar_image" widget="image" class="o_axw_settings_image"/></div></div></div></div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="axw_custom_font"><div class="o_setting_right_pane"><span class="o_form_label">Custom Font</span><div class="text-muted">A font installed on your users' computers, used with the font Custom font</div><div class="content-group"><div class="mt-2"><field name="axw_custom_font" placeholder="e.g. Segoe UI"/></div></div></div></div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
