@@ -1,0 +1,203 @@
+// Dark mode of the theme. It darkens the main screens on every supported version and works together
+// with the dark style sheets of Odoo where they are available.
+
+html.o_axw_theme.o_axw_dark {
+    color-scheme: dark;
+    --axw-d-bg: #17191e;
+    --axw-d-surface: #1f2229;
+    --axw-d-raised: #272b33;
+    --axw-d-border: #353a44;
+    --axw-d-text: #e5e7eb;
+    --axw-d-muted: #9ca3af;
+    --bs-body-bg: var(--axw-d-bg);
+    --bs-body-color: var(--axw-d-text);
+    --bs-emphasis-color: #f3f4f6;
+    --bs-secondary-color: var(--axw-d-muted);
+    --bs-secondary-bg: var(--axw-d-raised);
+    --bs-tertiary-bg: var(--axw-d-surface);
+    --bs-border-color: var(--axw-d-border);
+    --bs-heading-color: var(--axw-d-text);
+    --o-view-background-color: var(--axw-d-surface);
+    --o-webclient-background-color: var(--axw-d-bg);
+    --ControlPanel-background-color: var(--axw-d-bg);
+    --Kanban-background: var(--axw-d-bg);
+    --KanbanRecord-background: var(--axw-d-surface);
+    --KanbanGroup-background: var(--axw-d-bg);
+    --ListRenderer-thead-bg-color: var(--axw-d-surface);
+    --ListRenderer-tfoot-bg-color: var(--axw-d-surface);
+    --formView-sheet-bg: var(--axw-d-surface);
+    --Chatter-background: var(--axw-d-bg);
+
+    body.o_web_client, .o_action_manager, .o_content, .o_view_controller, .o_form_view, .o_list_view,
+    .o_kanban_view, .o_kanban_renderer, .o_control_panel, .o_form_sheet_bg, .o_calendar_view, .o_pivot,
+    .o_graph_view, .o_activity_view, .o_setting_container, .settings, .o_base_settings, .o_view_nocontent,
+    .o_form_renderer, .o_form_view_container, .o-mail-Form-chatter, .o-mail-Chatter, .o_settings_container,
+    .o_kanban_renderer.o_kanban_grouped, .o_list_renderer .o_list_table tbody, .o_calendar_renderer, .o_home_menu_background {
+        background-color: var(--axw-d-bg);
+        color: var(--axw-d-text);
+    }
+    .o_form_view .o_form_sheet, .o_kanban_record, .o_kanban_group, .modal-content, .dropdown-menu,
+    .popover, .o_searchview, .o_list_renderer, .card, .o_setting_box, .app_settings_block,
+    .o_ChatterContainer, .o_Chatter, .o_Message, .o_calendar_widget, .o_pivot table, .list-group-item,
+    .o-mail-Composer, .o-mail-Message-bubble, .o_searchview_facet, .o_kanban_renderer .o_kanban_record,
+    .o-dropdown--menu, .o_popover, .o_command_palette, .o_notification, .o_cp_switch_buttons .btn {
+        background-color: var(--axw-d-surface);
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border);
+    }
+    .o_list_table, .o_list_table thead, .o_list_table tfoot, .table {
+        --bs-table-bg: var(--axw-d-surface);
+        --bs-table-color: var(--axw-d-text);
+        --bs-table-hover-bg: var(--axw-d-raised);
+        background-color: var(--axw-d-surface);
+        color: var(--axw-d-text);
+    }
+    .o_list_table > thead > tr > th, .o_list_table > tbody > tr > td, .o_list_table > tfoot > tr > td,
+    .o_group_header {
+        background-color: var(--axw-d-surface);
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border);
+    }
+    .o_data_row:hover > td {
+        background-color: var(--axw-d-raised) !important;
+    }
+    .o_input, .form-control, .form-select, input, textarea, select {
+        background-color: transparent;
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border);
+    }
+    .o_field_widget .o_input:focus {
+        background-color: var(--axw-d-raised);
+    }
+    .dropdown-item, .o_menu_sections .dropdown-item {
+        color: var(--axw-d-text);
+
+        &:hover, &:focus {
+            background-color: var(--axw-d-raised);
+            color: #fff;
+        }
+    }
+    .text-muted, .o_form_label.o_readonly_modifier, .o_kanban_record .text-muted {
+        color: var(--axw-d-muted) !important;
+    }
+    .bg-white, .bg-light, .o_control_panel .o_cp_bottom, .o_searchview_input, .modal-header, .modal-footer {
+        background-color: var(--axw-d-surface) !important;
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border);
+    }
+    .btn-light:hover, .btn-light:focus, .btn-light.show, .btn-light:active, .btn-secondary:hover,
+    .btn-secondary:focus, .btn-secondary.show, .o_btn_circle:hover, .o_btn_circle:focus {
+        background-color: var(--axw-d-border) !important;
+        border-color: var(--axw-d-border) !important;
+        color: #fff !important;
+    }
+    .o_btn_circle::before {
+        background-color: var(--axw-d-raised) !important;
+    }
+    .btn-secondary, .btn-light, .o_form_statusbar .btn-secondary {
+        background-color: var(--axw-d-raised);
+        border-color: var(--axw-d-border);
+        color: var(--axw-d-text);
+    }
+    .o_form_statusbar, .o_statusbar_status .o_arrow_button {
+        background-color: var(--axw-d-surface);
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border);
+    }
+    .o_notebook .nav-tabs {
+        border-color: var(--axw-d-border);
+
+        .nav-link {
+            color: var(--axw-d-muted);
+
+            &.active {
+                background-color: var(--axw-d-surface);
+                color: var(--axw-d-text);
+                border-color: var(--axw-d-border) var(--axw-d-border) transparent;
+            }
+        }
+    }
+    .o_main_navbar {
+        border-bottom-color: var(--axw-d-border);
+    }
+    hr, .border, .border-top, .border-bottom {
+        border-color: var(--axw-d-border) !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        color: inherit;
+    }
+    .o_action_manager, .modal-content, .o_inner_group, .o_group, .o_td_label, .o_wrap_label, .o_form_label,
+    .form-check-label, label, .o_stat_info, .o_stat_text, .o_stat_value, .o_kanban_header, .o_column_title,
+    .o_kanban_counter, .o_kanban_record, .o_field_widget, .o_setting_right_pane, .o_form_label + span,
+    .o_kanban_renderer .text-truncate, .o_kanban_renderer b, .o_list_renderer, .o_searchview_input {
+        color: var(--axw-d-text);
+    }
+    .o_stat_text, .o_setting_right_pane .text-muted {
+        color: var(--axw-d-muted);
+    }
+    .breadcrumb, .nav-tabs, .o_notebook_headers, .o-mail-Chatter-top, .settings_tab, .settings,
+    .o_searchview .position-absolute.start-0.top-0, .o_setting_container .settings h2,
+    .o_settings_container h2, .app_settings_header, .app_settings_block h2 {
+        background-color: var(--axw-d-bg) !important;
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border) !important;
+    }
+    .o_calendar_container, .o_calendar_sidebar_container, .o_date_picker, .fc-scroller-harness, .fc-view,
+    .o_calendar_widget .fc-day, .o_calendar_widget th, .fc-col-header-cell, .o_datetime_picker {
+        background-color: var(--axw-d-surface) !important;
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border) !important;
+    }
+    .o_calendar_container, .o_calendar_sidebar_container, .o_date_picker, .o_datetime_picker {
+        .o_header_part, span:not(.fc-event *), button:not(.fc-event *), .fc-col-header-cell-cushion, .fc-daygrid-day-number {
+            color: var(--axw-d-text);
+        }
+    }
+    .oe_kanban_global_click, .oe_kanban_card, .o_kanban_record > div, .o_Chatter, .o_ThreadView, .o_MessageList,
+    .o_onboarding_main, .fc-day-grid, .fc-head-container, .fc-widget-header, .fc-bg, .ui-datepicker,
+    .o_calendar_sidepanel_container, .o_searchview, .o_kanban_add_column, .o_kanban_group,
+    .o_control_panel .d-flex.flex-column.flex-md-row {
+        background-color: var(--axw-d-surface) !important;
+        color: var(--axw-d-text);
+        border-color: var(--axw-d-border) !important;
+    }
+    .o_kanban_group, .o_kanban_renderer .o_kanban_header {
+        background-color: var(--axw-d-bg) !important;
+    }
+    .o_column_progress.bg-300, .text-bg-300, .bg-300 {
+        background-color: var(--axw-d-raised) !important;
+        color: var(--axw-d-text) !important;
+    }
+    .bg-view, .o_searchview_dropdown_toggler, .btn-outline-secondary, .o_btn_circle.btn-light,
+    .o_calendar_header .badge, .o_onboarding_container, .o_onboarding, .o_calendar_sync_onboarding {
+        background-color: var(--axw-d-surface) !important;
+        color: var(--axw-d-text) !important;
+        border-color: var(--axw-d-border) !important;
+    }
+    .o_optional_columns_dropdown_toggle, .o_kanban_record span:not(.o_tag):not(.badge):not([class*="text-"]):not(.o_tag *),
+    .o_kanban_record strong, .o_kanban_record .o_text_overflow, .o_kanban_record .oe_kanban_details {
+        color: var(--axw-d-text);
+    }
+    .o_list_table thead th, .o_list_table tfoot td {
+        background-image: none !important;
+    }
+    .o_day_of_week_cell, .o_week_number_cell {
+        background-color: var(--axw-d-raised) !important;
+    }
+    .text-body, .text-900, .text-dark, .o_sale_dashboard span:not([class*="text-"]) {
+        color: var(--axw-d-text) !important;
+    }
+    .o_column_title, .app_name, .o-mail-ListActivity-summary, .o_onboarding_main span {
+        color: var(--axw-d-text) !important;
+    }
+    .fc-day-today, .fc .fc-day-sat, .fc .fc-day-sun, .fc-non-business {
+        background-color: var(--axw-d-raised) !important;
+    }
+    .o_searchview_facet, .settings_tab .tab.selected, .settings_tab .selected {
+        background-color: var(--axw-d-raised) !important;
+        color: var(--axw-d-text) !important;
+    }
+    .settings_tab .tab {
+        color: var(--axw-d-text);
+    }
+}

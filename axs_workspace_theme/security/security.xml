@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rule_axw_theme_bookmark_own" model="ir.rule">
+        <field name="name">Workspace bookmarks: own bookmarks</field>
+        <field name="model_id" ref="model_axw_theme_bookmark"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+    </record>
+    <record id="rule_axw_theme_todo_own" model="ir.rule">
+        <field name="name">Workspace to-dos: own to-dos</field>
+        <field name="model_id" ref="model_axw_theme_todo"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+    </record>
+    <record id="rule_axw_theme_note_own" model="ir.rule">
+        <field name="name">Workspace notes: own notes</field>
+        <field name="model_id" ref="model_axw_theme_note"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+    </record>
+    <record id="rule_axw_theme_recent_own" model="ir.rule">
+        <field name="name">Recently viewed: own history</field>
+        <field name="model_id" ref="model_axw_theme_recent"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+    </record>
+    <record id="rule_axw_theme_column_order_own" model="ir.rule">
+        <field name="name">Column layouts: own layouts</field>
+        <field name="model_id" ref="model_axw_theme_column_order"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+    </record>
+    <!-- quick create: users read their own and the company's shared actions, and manage only their own -->
+    <record id="rule_axw_quick_create_read" model="ir.rule">
+        <field name="name">Quick create: own and shared actions</field>
+        <field name="model_id" ref="model_axw_theme_quick_create"/>
+        <field name="domain_force">['|', ('user_id', '=', user.id), '&amp;', ('user_id', '=', False), ('company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="perm_read" eval="True"/>
+        <field name="perm_write" eval="False"/>
+        <field name="perm_create" eval="False"/>
+        <field name="perm_unlink" eval="False"/>
+    </record>
+    <record id="rule_axw_quick_create_own" model="ir.rule">
+        <field name="name">Quick create: manage own actions</field>
+        <field name="model_id" ref="model_axw_theme_quick_create"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('base.group_user'))]"/>
+        <field name="perm_read" eval="False"/>
+        <field name="perm_write" eval="True"/>
+        <field name="perm_create" eval="True"/>
+        <field name="perm_unlink" eval="True"/>
+    </record>
+    <record id="rule_axw_quick_create_admin" model="ir.rule">
+        <field name="name">Quick create: administrators manage all actions</field>
+        <field name="model_id" ref="model_axw_theme_quick_create"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('base.group_system'))]"/>
+    </record>
+</odoo>

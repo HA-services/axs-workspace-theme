@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_axw_theme_bookmark_user,axw.theme.bookmark user,model_axw_theme_bookmark,base.group_user,1,1,1,1
+access_axw_theme_todo_user,axw.theme.todo user,model_axw_theme_todo,base.group_user,1,1,1,1
+access_axw_theme_note_user,axw.theme.note user,model_axw_theme_note,base.group_user,1,1,1,1
+access_axw_theme_recent_user,axw.theme.recent user,model_axw_theme_recent,base.group_user,1,1,1,1
+access_axw_theme_column_order_user,axw.theme.column.order user,model_axw_theme_column_order,base.group_user,1,1,1,1
+access_axw_theme_quick_create_user,axw.theme.quick.create user,model_axw_theme_quick_create,base.group_user,1,1,1,1
