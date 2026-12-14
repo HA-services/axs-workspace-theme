@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- search boxes above the columns and draggable column headers -->
+    <t t-inherit="web.ListRenderer" t-inherit-mode="extension">
+        <xpath expr="//thead/tr" position="after">
+            <tr t-if="this.axwShowSearch()" class="o_axw_search_row">
+                <th t-if="this.hasSelectors" class="o_axw_search_cell"/>
+                <t t-foreach="this.axwColumns()" t-as="column" t-key="column.id">
+                    <th class="o_axw_search_cell" t-att-data-name="column.name">
+                        <t t-set="axwKind" t-value="this.axwSearchKind(column)"/>
+                        <div t-if="axwKind" class="o_axw_search_box">
+                            <select t-if="axwKind === 'selection' or axwKind === 'boolean'" class="o_axw_search_input form-select form-select-sm" t-att-aria-label="column.label" t-on-change="(ev) => this.axwOnSelectChange(ev, column)">
+                                <option value="">All</option>
+                                <t t-if="axwKind === 'boolean'">
+                                    <option value="1">Yes</option>
+                                    <option value="0">No</option>
+                                </t>
+                                <t t-else="">
+                                    <t t-foreach="this.axwSelectionOptions(column)" t-as="option" t-key="option[0]">
+                                        <option t-att-value="option[0]" t-out="option[1]"/>
+                                    </t>
+                                </t>
+                            </select>
+                            <input t-else="" type="text" class="o_axw_search_input form-control form-control-sm"
+                                t-att-placeholder="this.axwPlaceholder(column)" t-att-aria-label="column.label"
+                                t-att-list="axwKind === 'relation' ? this.axwDatalistId(column) : undefined"
+                                t-on-keydown="(ev) => this.axwOnSearchKeydown(ev, column)"
+                                t-on-keyup="(ev) => this.axwOnSearchKeyup(ev, column)"/>
+                            <button type="button" class="o_axw_condition_btn btn btn-link btn-sm p-0" title="Modify condition" aria-label="Modify condition" t-on-click.stop="() => this.axwOpenCondition(column)">
+                                <i class="oi oi-filled" data-icon="filter_alt" aria-hidden="true"/>
+                            </button>
+                        </div>
+                    </th>
+                </t>
+                <t t-foreach="this.axwTrailingCells()" t-as="cell" t-key="cell">
+                    <th class="o_axw_search_cell">
+                        <button t-if="cell_first and this.axwHasCustomOrder()" type="button" class="btn btn-link btn-sm p-0 o_axw_reset_columns" title="Restore the column order" aria-label="Restore the column order" t-on-click.stop="() => this.axwResetOrder()">
+                            <i class="oi" data-icon="undo" aria-hidden="true"/>
+                        </button>
+                    </th>
+                </t>
+            </tr>
+        </xpath>
+        <xpath expr="//thead/tr/t/th[@t-att-data-name='column.name']" position="attributes">
+            <attribute name="t-att-draggable">this.axwReorderEnabled() ? 'true' : undefined</attribute>
+            <attribute name="t-on-dragstart">(ev) => this.axwDragStart(ev, column)</attribute>
+            <attribute name="t-on-dragover">(ev) => this.axwDragOver(ev, column)</attribute>
+            <attribute name="t-on-dragleave">(ev) => this.axwDragLeave(ev)</attribute>
+            <attribute name="t-on-dragend">(ev) => this.axwDragEnd(ev)</attribute>
+            <attribute name="t-on-drop">(ev) => this.axwDrop(ev, column)</attribute>
+        </xpath>
+    </t>
+
+    <!-- attachments column -->
+    <t t-inherit="web.ListRenderer.RecordRow" t-inherit-mode="extension">
+        <xpath expr="//t[@t-as='column']" position="inside">
+            <t t-if="column.type === 'axw_attachments'">
+                <td class="o_data_cell o_axw_att_cell text-center" tabindex="-1">
+                    <button t-if="this.axwAttachmentCount(record)" type="button" class="btn btn-link btn-sm p-0 o_axw_att_btn" t-att-title="this.axwAttachmentCount(record) + ' attachment(s)'" t-on-click="(ev) => this.axwOpenAttachments(ev, record)">
+                        <i class="oi" data-icon="attach_file" aria-hidden="true"/>
+                        <span class="o_axw_att_count" t-out="this.axwAttachmentCount(record)"/>
+                    </button>
+                </td>
+            </t>
+        </xpath>
+    </t>
+
+    <!-- split view: the record in a panel beside the list -->
+    <t t-inherit="web.ListView" t-inherit-mode="extension">
+        <xpath expr="//Layout" position="inside">
+            <div t-if="this.axwSplit.resId" class="o_axw_split">
+                <div class="o_axw_split_handle" title="Drag to resize" t-on-pointerdown="(ev) => this.axwStartResize(ev)"/>
+                <div class="o_axw_split_header">
+                    <span class="o_axw_split_title text-truncate" t-out="this.axwSplit.title"/>
+                    <button type="button" class="btn btn-link btn-sm o_axw_split_full" title="Open in full page" aria-label="Open in full page" t-on-click="() => this.axwOpenFull()">
+                        <i class="oi" data-icon="expand_content" aria-hidden="true"/>
+                    </button>
+                    <button type="button" class="btn btn-link btn-sm o_axw_split_tab" title="Open in a new tab" aria-label="Open in a new tab" t-on-click="() => this.axwOpenNewTab()">
+                        <i class="oi" data-icon="open_in_new" aria-hidden="true"/>
+                    </button>
+                    <button type="button" class="btn btn-link btn-sm o_axw_split_close" title="Close" aria-label="Close" t-on-click="() => this.axwCloseSplit()">
+                        <i class="oi" data-icon="close" aria-hidden="true"/>
+                    </button>
+                </div>
+                <iframe class="o_axw_split_frame" t-att-src="this.axwSplit.src" title="Record"/>
+            </div>
+        </xpath>
+    </t>
+</templates>

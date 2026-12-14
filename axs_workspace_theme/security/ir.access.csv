@@ -1,0 +1,9 @@
+id,name,model_id,group_id/id,operation,domain
+access_axw_theme_bookmark_user,axw.theme.bookmark user,axw.theme.bookmark,base.group_user,crud,"[('user_id', '=', user.id)]"
+access_axw_theme_todo_user,axw.theme.todo user,axw.theme.todo,base.group_user,crud,"[('user_id', '=', user.id)]"
+access_axw_theme_note_user,axw.theme.note user,axw.theme.note,base.group_user,crud,"[('user_id', '=', user.id)]"
+access_axw_theme_recent_user,axw.theme.recent user,axw.theme.recent,base.group_user,crud,"[('user_id', '=', user.id)]"
+access_axw_theme_column_order_user,axw.theme.column.order user,axw.theme.column.order,base.group_user,crud,"[('user_id', '=', user.id)]"
+access_axw_quick_create_read,axw.theme.quick.create read,axw.theme.quick.create,base.group_user,r,"['|', ('user_id', '=', user.id), '&', ('user_id', '=', False), ('company_id', 'in', company_ids)]"
+access_axw_quick_create_own,axw.theme.quick.create own,axw.theme.quick.create,base.group_user,cud,"[('user_id', '=', user.id)]"
+access_axw_quick_create_admin,axw.theme.quick.create admin,axw.theme.quick.create,base.group_system,crud,

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="axs_workspace_theme.Systray">
+        <div class="o_axw_systray d-flex align-items-center h-100">
+            <button t-if="this.state.layout === 'mega'" type="button" class="o_axw_systray_btn o_axw_mega_trigger" title="Menu" aria-label="Menu" t-on-click="() => this.openMega()">
+                <i class="oi" data-icon="menu" aria-hidden="true"/>
+                <span class="o_axw_mega_label">Menu</span>
+                <i class="oi" data-icon="keyboard_arrow_down" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axw_systray_btn o_axw_btn_apps" title="All apps" aria-label="All apps" t-on-click="() => this.openDrawer()">
+                <i class="oi" data-icon="grid_view" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axw_systray_btn o_axw_btn_dark" title="Night mode" aria-label="Night mode" t-on-click="() => this.toggleDark()">
+                <i class="oi" t-att-data-icon="this.state.dark ? 'light_mode' : 'dark_mode'" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axw_systray_btn o_axw_btn_quick" title="Quick settings" aria-label="Quick settings" t-on-click="() => this.openQuick()">
+                <i class="oi" data-icon="tune" aria-hidden="true"/>
+            </button>
+            <button type="button" class="o_axw_systray_btn o_axw_btn_theme" title="Theme" aria-label="Theme" t-on-click="() => this.openCustomizer()">
+                <i class="oi" data-icon="brush" aria-hidden="true"/>
+            </button>
+        </div>
+    </t>
+</templates>

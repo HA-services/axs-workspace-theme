@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- quick create actions offered to everyone -->
+    <record id="view_axw_quick_create_list" model="ir.ui.view">
+        <field name="name">axw.theme.quick.create.list</field>
+        <field name="model">axw.theme.quick.create</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="model_id" options="{'no_create': True}"/>
+                <field name="icon"/>
+                <field name="user_id" options="{'no_create': True}"/>
+                <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_axw_quick_create_search" model="ir.ui.view">
+        <field name="name">axw.theme.quick.create.search</field>
+        <field name="model">axw.theme.quick.create</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="user_id"/>
+                <filter name="shared" string="Shared with everyone" domain="[('user_id', '=', False)]"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+    <record id="action_axw_quick_create" model="ir.actions.act_window">
+        <field name="name">Quick Create Actions</field>
+        <field name="res_model">axw.theme.quick.create</field>
+        <field name="view_mode">list</field>
+        <field name="context">{'search_default_shared': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Offer a quick create action to everyone</p>
+            <p>Shared actions appear in the Quick create menu of every user. Users can add their own as well.</p>
+        </field>
+    </record>
+
+    <record id="res_config_settings_view_form_axw_theme" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.axw.theme</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="90"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Workspace Theme" string="Workspace Theme" name="axs_workspace_theme" logo="/axs_workspace_theme/static/description/icon.png" groups="base.group_system">
+                    <block title="Theme" name="axw_theme_main">
+                        <setting id="axw_theme_editor" string="Company Theme" help="Menu layout, colours, icons, buttons, fonts and workspace tools every user starts with">
+                            <button name="action_axw_open_customizer" type="object" string="Open the theme editor" icon="brush" class="btn-link"/>
+                        </setting>
+                        <setting id="axw_theme_allow_user" help="Users may choose their own layout, colours and styles. Dark mode, zoom, app order and split view are always personal">
+                            <field name="axw_theme_allow_user"/>
+                        </setting>
+                        <setting id="axw_quick_create" string="Quick Create Actions" help="Documents everyone can create from the workspace bar">
+                            <button name="%(axs_workspace_theme.action_axw_quick_create)d" type="action" string="Manage quick create actions" icon="add" class="btn-link"/>
+                        </setting>
+                    </block>
+                    <block title="Images and Fonts" name="axw_theme_images">
+                        <setting id="axw_drawer_image" string="App Menu Image" help="Background image users can choose for the app menu">
+                            <field name="axw_drawer_image" widget="image" class="o_axw_settings_image"/>
+                        </setting>
+                        <setting id="axw_sidebar_image" string="Sidebar Image" help="Background image users can choose for the sidebar">
+                            <field name="axw_sidebar_image" widget="image" class="o_axw_settings_image"/>
+                        </setting>
+                        <setting id="axw_custom_font" string="Custom Font" help="A font installed on your users' computers, used with the font Custom font">
+                            <field name="axw_custom_font" placeholder="e.g. Segoe UI"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
