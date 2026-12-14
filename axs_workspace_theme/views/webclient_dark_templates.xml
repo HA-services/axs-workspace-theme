@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo 17 and 18 load their dark style sheets from a cookie: the theme uses the user's choice instead -->
+    <template id="webclient_bootstrap_axw_dark" inherit_id="web.webclient_bootstrap">
+        <xpath expr="//t[@t-call-assets='web.assets_web_dark']/.." position="attributes">
+            <attribute name="t-if">request.env.user._is_internal() and request.env.user._axw_is_dark()</attribute>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,1425 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* axs_workspace_theme
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 12:53+0000\n"
+"PO-Revision-Date: 2026-12-14 12:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "%s created."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "%s h ago"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "%s min ago"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/bookmark.py:0
+msgid "A bookmark must be a page of this database."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid ""
+"A font installed on your users' computers, used with the font Custom font"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/res_company.py:0
+msgid "A font name may only contain letters, digits, spaces and dashes."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__active
+msgid "Active"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Actual size"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Add"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Add an action"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Add note"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Add the documents you create most often."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Add to favourites"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "All"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/systray.xml:0
+msgid "All apps"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_company__axw_drawer_image
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_config_settings__axw_drawer_image
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "App Menu Image"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "App icons"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "App menu background"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Apps"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.view_axw_quick_create_search
+msgid "Archived"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_ir_attachment
+msgid "Attachment"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Attachments in lists"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Back to the company theme."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Background"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Background image users can choose for the app menu"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Background image users can choose for the sidebar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_note__color__blue
+msgid "Blue"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Bookmark or remove this page"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Bookmark removed"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Bookmark this page"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Bookmarks"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Buttons"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "By category"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Chatter"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Choose a document type first."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/workspace.py:0
+msgid "Choose a document type that stores records."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Clear the history"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Close"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Collapse all groups"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Collapse the sidebar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__color
+msgid "Color"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Colour"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Colours"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_column_order
+msgid "Column Order of a List"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__columns
+msgid "Columns"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__company_id
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__building
+msgid "Company"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Company Theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Company image"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Company theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Company theme saved."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_company__axw_theme_prefs
+msgid "Company theme, stored as JSON."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__user
+msgid "Contact"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__content
+msgid "Content"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__create_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__create_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__create_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__create_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__create_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__create_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__create_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__create_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__create_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__create_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Custom"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_company__axw_custom_font
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_config_settings__axw_custom_font
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Custom Font"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Custom font (set it in the settings)"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Day mode"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Debug mode"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Defaults for new users"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Delete"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__truck
+msgid "Delivery"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__display_name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__display_name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__display_name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__display_name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__display_name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__file-text
+msgid "Document"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__model_id
+msgid "Document Type"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Document type"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Documents everyone can create from the workspace bar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__done
+msgid "Done"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Download"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Drag and drop list columns"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Drag the icons to reorder them"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Drag to reorder"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Drag to resize"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__date_deadline
+msgid "Due"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Due date"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__calendar
+msgid "Event"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Expand all groups"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Expand the sidebar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Favourites"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Filter menus"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Filter menus..."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Filter..."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Find a document type, e.g. Contact"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Font"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Forms"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Full screen"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_note__color__green
+msgid "Green"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_note__color__grey
+msgid "Grey"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Group apps by category"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Hide the workspace bar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Horizontal"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__id
+msgid "ID"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__icon
+msgid "Icon"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Images and Fonts"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/workspace.py:0
+msgid "Invalid list."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Kanban quick view"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__name
+msgid "Label"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Language"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__write_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__write_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__write_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__write_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__write_uid
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__write_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__write_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__write_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__write_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__write_date
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Leave debug mode"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,help:axs_workspace_theme.field_axw_theme_quick_create__user_id
+msgid "Leave empty to offer this action to every user of the company."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Main colour"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Manage my actions"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Manage quick create actions"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Mega menu"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/systray.xml:0
+#: model:ir.model,name:axs_workspace_theme.model_ir_ui_menu
+msgid "Menu"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Menu layout"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid ""
+"Menu layout, colours, icons, buttons, fonts and workspace tools every user "
+"starts with"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Menus"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__envelope
+msgid "Message"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__res_model
+msgid "Model"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__res_model
+msgid "Model Name"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/list_tools.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Modify condition"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__money
+msgid "Money"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "My theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__name
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__name
+msgid "Name"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_company__axw_custom_font
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_config_settings__axw_custom_font
+msgid ""
+"Name of a font installed on your users' computers, used when the font "
+"\"Custom font\" is chosen. Letters, digits, spaces and dashes only."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/systray.xml:0
+msgid "Night mode"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "No"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "No app or menu matches your search."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "No attachment."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid ""
+"No bookmark yet. Use the bookmark button of the workspace bar on any page."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "No menu matches your filter."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "No note yet. Notes are private to you."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "No preview for this type of file."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Notes"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Notes and to-do"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Nothing matches your filter."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Nothing to do. Add your first task above."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.actions.act_window,help:axs_workspace_theme.action_axw_quick_create
+msgid "Offer a quick create action to everyone"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/res_users.py:0
+msgid "Only administrators can change the company theme."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Open"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Open app"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Open in a new tab"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Open in full page"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Open list records in a split view"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Open tasks: "
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Open the theme editor"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__briefcase
+msgid "Opportunity"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__shopping-cart
+msgid "Order"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Other"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__user_id
+msgid "Owner"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Page bookmarked"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Personal"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_users__axw_theme_prefs
+msgid "Personal Theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_users__axw_theme_prefs
+msgid "Personal theme preferences, stored as JSON."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Pin to the top"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_note__color__pink
+msgid "Pink"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__pinned
+msgid "Pinned"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__plus
+msgid "Plus"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__cube
+msgid "Product"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_quick_create
+msgid "Quick Create Action"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.actions.act_window,name:axs_workspace_theme.action_axw_quick_create
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Quick Create Actions"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Quick create"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Quick create action added."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Quick create, recent records, bookmarks, notes and view tools"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/systray.xml:0
+msgid "Quick settings"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/view_tools.xml:0
+msgid "Quick view"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_recent
+msgid "Recently Viewed Record"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Recently viewed"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Record"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__res_id
+msgid "Record ID"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Records you open appear here."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Refresh view"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Remember recently viewed records"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Remove"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Remove from favourites"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Remove the bookmark of this page"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Restore the column order"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Save"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Save or discard your changes first."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/list_tools.js:0
+msgid "Search"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Search apps and menus"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Search apps and menus..."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Search boxes above list columns"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__sequence
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_quick_create__sequence
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.actions.act_window,help:axs_workspace_theme.action_axw_quick_create
+msgid ""
+"Shared actions appear in the Quick create menu of every user. Users can add "
+"their own as well."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.view_axw_quick_create_search
+msgid "Shared with everyone"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Show the workspace bar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Sidebar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_company__axw_sidebar_image
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_config_settings__axw_sidebar_image
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Sidebar Image"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Sidebar colour"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Size"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Something to do"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Split view is off: records open in full page"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Split view is on: records open beside the list"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Split view off."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Split view on: click a record to open it beside the list."
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_quick_create__icon__check-square
+msgid "Task"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Text"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/xml/systray.xml:0
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Theme saved."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/res_users.py:0
+msgid "This language is not installed."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/list_tools.js:0
+msgid "This value cannot be searched in this column."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "To-do"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Top bar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/workspace.py:0
+msgid "Unknown document type."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Unpin"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__url
+msgid "Url"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Use the company theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_res_users
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_bookmark__user_id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__user_id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_note__user_id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__user_id
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_todo__user_id
+msgid "User"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_company__axw_theme_allow_user
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_config_settings__axw_theme_allow_user
+msgid "Users Can Customise the Theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid ""
+"Users may choose their own layout, colours and styles. Dark mode, zoom, app "
+"order and split view are always personal"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_column_order__view_key
+msgid "View Key"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "View refreshed"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_axw_theme_recent__visited
+msgid "Visited"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_company__axw_theme_allow_user
+#: model:ir.model.fields,help:axs_workspace_theme.field_res_config_settings__axw_theme_allow_user
+msgid ""
+"When unticked, every user sees the company theme. Dark mode, zoom, favourite"
+" apps, app order, split view and the other personal options stay personal."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Workspace"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_bookmark
+msgid "Workspace Bookmark"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_note
+msgid "Workspace Note"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model.fields,field_description:axs_workspace_theme.field_res_company__axw_theme_prefs
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "Workspace Theme"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model:ir.model,name:axs_workspace_theme.model_axw_theme_todo
+msgid "Workspace To-do"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Workspace bar"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Workspace tools"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Write a note..."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: model:ir.model.fields.selection,name:axs_workspace_theme.selection__axw_theme_note__color__yellow
+msgid "Yellow"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/xml/list_tools.xml:0
+msgid "Yes"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/workspace.py:0
+msgid "You cannot create documents of this type."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-python
+#: code:addons/axs_workspace_theme/models/res_users.py:0
+msgid "Your company does not allow personal themes."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid ""
+"Your company sets the theme. You can still choose night mode, zoom, the app "
+"order and the workspace options below."
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "Zoom"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Zoom in"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+#: code:addons/axs_workspace_theme/static/src/js/workspace_bar.js:0
+msgid "Zoom out"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/list_tools.js:0
+msgid "e.g. 2026-01-31 or a..b"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/list_tools.js:0
+msgid "e.g. >100 or 10..20"
+msgstr ""
+
+#. module: axs_workspace_theme
+#: model_terms:ir.ui.view,arch_db:axs_workspace_theme.res_config_settings_view_form_axw_theme
+msgid "e.g. Segoe UI"
+msgstr ""
+
+#. module: axs_workspace_theme
+#. odoo-javascript
+#: code:addons/axs_workspace_theme/static/src/js/theme_core.js:0
+msgid "just now"
+msgstr ""
