@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- theme classes and colours applied before the web client starts, so the page does not flicker -->
+    <template id="webclient_bootstrap_axw_theme" inherit_id="web.webclient_bootstrap">
+        <xpath expr="//meta[@name='theme-color']" position="replace">
+            <t t-set="axw_head" t-value="request.env.user._axw_theme_head() if request and request.env.user._is_internal() else None"/>
+            <meta name="theme-color" t-att-content="axw_head['theme_color'] if axw_head else '#0f1f3d'"/>
+            <script t-if="axw_head" type="text/javascript">
+                document.documentElement.className += " " + <t t-out="json.dumps(axw_head['classes'])"/>;
+                document.documentElement.setAttribute("style", <t t-out="json.dumps(axw_head['style'])"/>);
+                if (new URLSearchParams(window.location.search).has("axw_embed")) {
+                    document.documentElement.classList.add("o_axw_embed");
+                }
+            </script>
+        </xpath>
+    </template>
+</odoo>

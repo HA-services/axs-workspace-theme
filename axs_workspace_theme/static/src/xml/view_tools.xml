@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- quick view button on kanban cards -->
+    <t t-inherit="web.KanbanRecord" t-inherit-mode="extension">
+        <xpath expr="article" position="inside">
+            <button t-if="this.axwQuickViewEnabled()" type="button" class="o_axw_quick_view btn btn-sm" title="Quick view" aria-label="Quick view" t-on-click="(ev) => this.axwQuickView(ev)">
+                <i class="fa fa-eye" aria-hidden="true"/>
+            </button>
+        </xpath>
+    </t>
+</templates>
